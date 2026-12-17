@@ -69,18 +69,6 @@ slm_tupi/
 ├── .gitignore
 │
 ├── data/                      # datasets (ver data/README.md)
-├── splits/                    # ids de treino/teste de cada semente
-│
-├── experiments/
-│   ├── tupi_exp/              # código comum: perfis (config.py) e divisões (splits.py)
-│   ├── exp01_hparams/         # experimento descrito neste README
-│   │   ├── sft_exp01.ipynb             # SFT de uma semente
-│   │   ├── eval_exp01.ipynb            # inferência com o modelo ajustado
-│   │   ├── inference_base_exp01.ipynb  # linha de base zero-shot no teste de cada semente
-│   │   ├── resume_exp01_seed99.py      # retoma a semente 99 do último checkpoint
-│   │   └── logs/exp01_hparams/peft_64_Tu_Po/   # execuções, predições, juiz, avaliação
-│   └── exp02_lexicon/, exp03_split_aug/, reports/, tests/   # fora do escopo deste README
-│
 ├── notebooks/                 # configuração exploratória (sft.ipynb, eval_sft.ipynb)
 ├── script/
 │   ├── build_datasets.py      # gera os conjuntos de treino e histórico em data/
@@ -92,9 +80,6 @@ slm_tupi/
 │   ├── utils_train.py         # pre_process (limpeza) e create_prompt
 │   └── utils_nlp.py           # normalização de texto para detectar duplicatas
 │
-├── docs/
-│   └── report/
-│       └── Relatorio_Final.md # relatório da configuração exploratória
 └── assets/                    # figuras
 ```
 
