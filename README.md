@@ -225,7 +225,7 @@ Student before fine-tuning (*zero-shot*) → after it, on the same test sets: me
 
 All 24 comparisons are significant after Holm's correction (*t* test on the five per-seed gains): *p*<sub>Holm</sub> < 0.001 in the overall and synthetic sets, and between < 0.001 and 0.010 in the historical one. The gain points toward improvement in all five seeds, and the per-seed Wilcoxon test is significant everywhere except for the historical EM. The large relative changes in BLEU, ROUGE-L, Jaccard, EM and the judge score come partly from the near-zero baseline.
 
-![chrF++ and LLM-as-a-Judge score before and after fine-tuning, overall and by subset, with the mean of the five seeds and the value of each seed](assets/fig_before_after.png)
+![chrF++ and LLM-as-a-Judge score before and after fine-tuning, overall and by subset, with the mean of the five seeds and the value of each seed](assets/fig_before_after_compact.pdf)
 
 Paired comparison in each seed. Δ is the mean per-sentence gain (after − before), with the rank-biserial correlation in parentheses; all overall cells have *n* = 593. The Wilcoxon test is significant in every cell (largest *p*-value: 6.7 × 10⁻⁷). The last row is the *p*-value of the *t* test on the five Δ values, without correction.
 
@@ -278,7 +278,7 @@ The first three columns are measured against the human reference; *Student × te
 
 ### LLM-as-a-Judge
 
-![Distribution of the LLM-as-a-Judge scores before and after fine-tuning, over the predictions of the five seeds, for the historical and synthetic subsets](assets/fig_judge_distribution.png)
+![Distribution of the LLM-as-a-Judge scores before and after fine-tuning, over the predictions of the five seeds, for the historical and synthetic subsets](assets/fig_judge_distribution.pdf)
 
 - **Before fine-tuning, almost everything gets zero.** 93.1% of the historical translations and 90.9% of the synthetic ones got a score of zero, and the highest score was 0.6.
 - **After fine-tuning, the subsets split apart.** 89.4% of the synthetic translations get the maximum score. On the historical ones, 68.8% still get zero, 27.2% fall between 0.1 and 0.3 and only 1.3% reach 0.7 or more: the translations start to get isolated elements right, such as a word or the general structure, without preserving the meaning of the sentence.
